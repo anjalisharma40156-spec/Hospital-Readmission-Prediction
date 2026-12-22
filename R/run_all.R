@@ -1,0 +1,8 @@
+source("R/download_dataset.R")
+source("R/inspect_dataset.R")
+source("R/inspect_target.R")
+source("R/preprocess_data.R")
+source("R/train_logistic.R")
+source("R/train_decision_tree.R")
+source("R/compare_models.R")
+source("R/improve_models.R")

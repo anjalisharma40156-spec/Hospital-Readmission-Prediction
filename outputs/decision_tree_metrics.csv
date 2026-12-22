@@ -1,0 +1,2 @@
+"model","accuracy","precision","recall","f1_score","auc"
+"Decision Tree",0.911982662192394,0,0,0,0.631181244369783

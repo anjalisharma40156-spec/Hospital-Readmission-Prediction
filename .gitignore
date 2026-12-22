@@ -47,3 +47,30 @@ po/*~
 
 # RStudio Connect folder
 rsconnect/
+
+# Dataset archives, raw UCI files, and generated serialized objects
+/data/dataset.zip
+/data/diabetic_data.csv
+/data/IDS_mapping.csv
+*.rds
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+.Renviron
+.Renviron.*
+.Rprofile
+
+# Editor, operating system, and temporary files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.tmp
+*.temp
+*.bak
+*.log
+*.swp
+*.swo
+~$*

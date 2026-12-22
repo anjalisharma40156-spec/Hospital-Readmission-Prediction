@@ -1,0 +1,17 @@
+"feature","importance"
+"discharge_disposition_id",65.9528551325398
+"number_inpatient",33.6132368831421
+"admission_type_id",12.1326554153359
+"time_in_hospital",6.08057989719137
+"diag_1V57",5.53657002737896
+"admission_source_id",3.88356883008243
+"age[80-90)",3.70172543593728
+"max_glu_serumNone",2.81194444796277
+"number_diagnoses",2.16303419074059
+"age[90-100)",1.45080133941818
+"diag_1715",1.17632423832949
+"num_medications",1.16485643897487
+"diag_1820",0.389847242468307
+"insulinNo",0.351084022336515
+"number_emergency",0.0282000214270179
+"number_outpatient",0.0120857234687174
